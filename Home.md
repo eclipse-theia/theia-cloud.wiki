@@ -17,11 +17,13 @@ The result is highly scalable Theia based IDEs, each IDE type underpinned by a K
 The initial strawman is proposed to provide the facility for a dev to login to a provisioned C++ dev env within 5 seconds.
 
 ## Specific technology for strawman
-* Theia IDE supporting Clangd-9 on Debian 10 as a Docker image
-* IDE embodied as a Kubernetes service (and deployment)
-* KeyCloak as OAUTH2 provider
-* KeyCloak-Proxy (new name for KeyCloak GateKeeper)
-* Kubernetes labels as the means to 'reserve and provision' an active pod for user session
+* Theia IDE supporting Clangd-9 on Debian 10 as a Docker image (the App)
+* IDE embodied as a Kubernetes Service (via a Deployment)
+* Keycloak as OAUTH2 provider
+* Keycloak-Proxy (new name for GateKeeper) - this sits between the service and the app (Theia IDE)
+* Kubernetes labels as the means to 'reserve and provision' an active pod for user session (to be proven)
 * Kubernetes secrets as the means to furnish a provisioned pod with the user 'profile' which may contain key files (e.g. git keys)
 
-![](https://miro.medium.com/max/700/1*UheEv8glT8r7YF-GFnZCEg.png)
+The follow image shows the Kubernetes based architecture at the high level.
+
+![A Kubernetes based scheme for workspaces](https://miro.medium.com/max/700/1*UheEv8glT8r7YF-GFnZCEg.png)
