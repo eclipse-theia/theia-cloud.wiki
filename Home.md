@@ -13,3 +13,12 @@ Theia Cloud is a light weight workspace management capability the marries: Theia
 The result is highly scalable Theia based IDEs each IDE type underpinned by a Kubernetes service wth readied pods.
 
 # Quick-win strawman
+
+To provide the facility for a dev to login to a provisioned C++ dev env within 5 seconds.
+
+## Specific technology for strawman
+* Theia IDE supporting Clangd-9 on Debian 10
+* IDE embodied as a Kubernetes service (and deployment)
+* KeyCloak as OAUTH2 provider
+* KeyCloak-proxy
+* Kubernetes labels as means to 'reserve and provision' an active pod for user session
