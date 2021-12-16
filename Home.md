@@ -6,4 +6,10 @@ It's about fast workspaces for IDEs based on Theia. Theia is fast per se, fast h
 
 Take a single instance Theia environment that works on an individuals server. How can that be served to a mass market with super quick start up?
 
-Eclipse solves a superset of the problem but suffers from start up that is too slow. Gitpod is a close source service that serves workspaces and it does this in a performant way. Both Che and Gitpod leverage Kubernetes for scale. 
+Eclipse solves a superset of the problem but suffers from start up that is too slow. Gitpod is a close source service that serves workspaces and it does this in a performant way. Both Che and Gitpod leverage Kubernetes for scale.
+
+Theia Cloud is a light weight workspace management capability the marries: Theia, an OAUTH2 based authentication and authorisation capability, and Kubernetes.
+
+The result is highly scalable Theia based IDEs each IDE type underpinned by a Kubernetes service wth readied pods.
+
+# Quick-win strawman
