@@ -23,3 +23,5 @@ The initial strawman is proposed to provide the facility for a dev to login to a
 * KeyCloak-Proxy (new name for KeyCloak GateKeeper)
 * Kubernetes labels as the means to 'reserve and provision' an active pod for user session
 * Kubernetes secrets as the means to furnish a provisioned pod with the user 'profile' which may contain key files (e.g. git keys)
+
+![](https://miro.medium.com/max/700/1*UheEv8glT8r7YF-GFnZCEg.png)
