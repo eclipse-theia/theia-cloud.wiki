@@ -20,6 +20,6 @@ The initial strawman is proposed to provide the facility for a dev to login to a
 * Theia IDE supporting Clangd-9 on Debian 10 as a Docker image
 * IDE embodied as a Kubernetes service (and deployment)
 * KeyCloak as OAUTH2 provider
-* KeyCloak-proxy
+* KeyCloak-Proxy (new name for KeyCloak GateKeeper)
 * Kubernetes labels as the means to 'reserve and provision' an active pod for user session
 * Kubernetes secrets as the means to furnish a provisioned pod with the user 'profile' which may contain key files (e.g. git keys)
